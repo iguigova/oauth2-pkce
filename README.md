@@ -43,7 +43,7 @@ recommends PKCE for every client, confidential ones like this included.
 - `src/oauth2_pkce/core.clj`: settings from the environment, and the server
   on 127.0.0.1.
 
-## Run it
+## Use it
 
 Create an OAuth client in the Google Cloud console (APIs & Services →
 Credentials → Create credentials → OAuth client ID, of type *Web
