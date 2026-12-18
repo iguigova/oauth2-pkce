@@ -1,3 +1,10 @@
 .cpcache/
 target/
 .nrepl-port
+
+# Secrets never enter git.
+.secrets/
+.env
+.env.*
+.ssh/
+!.env.example
